@@ -1,0 +1,3 @@
+pip install pandas matplotlib seaborn wordcloud nltk streamlit
+
+streamlit run wine_analysis.py
